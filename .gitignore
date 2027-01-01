@@ -1,0 +1,28 @@
+# Game content. Never commit the ROM or anything decoded from it.
+/rom/*
+!/rom/README.md
+/assets/
+*.sfc
+*.smc
+*.srm
+/saves/
+
+# Local tools and assistant files
+/tools/
+/.claude/
+/.cursor/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+
+# Build output and editor files
+bin/
+obj/
+artifacts/
+TestResults/
+.vs/
+.vscode/
+.idea/
+*.user
+.DS_Store
+Thumbs.db

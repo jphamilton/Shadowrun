@@ -1,0 +1,2282 @@
+# New game
+new
+wait 2600
+open 688
+get Slap Patch
+get Scalpel
+look Slab
+do Wooden Door,Open
+get Torn Paper
+read Torn Paper
+exit 31
+exit 1
+talk Decker,HitMen,Talk
+bye
+open Broken Gate
+get Dog Collar
+exit 4
+exit 2
+get Beretta
+weapon Beretta
+fight Orc
+look Bulletin Board
+ask Talk
+bye
+look -1
+get Leather Jacket
+armor Leather
+exit 15
+exit 5
+talk Club Manager,HitMen,Shadowrunners,Firearms,Talk
+bye
+get Iced Tea
+give Iced Tea,Club patron
+talk A Busy Man,Talk
+bye
+talk Club patron,Talk,Tickets,Maria,Grinder,Lone Star
+bye
+exit 6
+exit 54
+exit 65
+look Cyberdeck
+get Cyberdeck
+exit 52
+exit 63
+exit 16
+exit 421
+exit 58
+exit 69
+look Seems
+talk Seems
+bye
+look Seems
+get Door Key
+get Memo
+read Memo
+use Slap Patch,Seems
+exit 60
+exit 61
+exit 14
+exit 21
+exit 55
+use Door Key,1
+wait 60
+goto 600,458,10
+trigger 923
+get Shades
+look Ripped Note
+get Ripped Note
+open Filing Cabinet
+look Video Phone
+use Shades
+do Bed,Use
+sleep 1
+exit 57
+exit 23
+exit 13
+trigger 622
+exit 18
+talk Mortician,Grinder
+bye
+talk 290,Grinder
+bye
+settle 60
+open 690
+talk 292,Talk,Grinder
+settle 60
+open 690
+settle 30
+bye
+exit 31
+exit 1
+exit 21
+exit 55
+exit 50
+clear
+exit 327
+trigger 923
+sleep 0
+exit 57
+exit 50
+wait 30
+clear
+exit 71
+farm 50,160,13,Attribute/Body
+trigger 923
+sleep 1,Skills/Firearms/2
+exit 57
+exit 23
+exit 13
+exit 4
+exit 5
+exit 6
+exit 48
+exit 348
+talk Business,Talk,Lone Star
+pick Yes
+ask Shadowrunners,Hiring,Negotiation
+bye
+use LoneStar Badge
+exit 477
+exit 62
+exit 16
+trigger 622
+exit 18
+talk 292,Grinder
+pick Yes
+bye
+settle 200
+open 690
+settle 40
+look 690
+get Credstick
+look 690
+open 691
+settle 40
+look 691
+get Tickets
+exit 31
+exit 1
+exit 4
+exit 48
+use Credstick,Video Phone
+do Video Phone,Use
+wait 120
+use Credstick,Video Phone
+exit 62
+exit 5
+do Video Phone,Use
+wait 120
+use Credstick,Video Phone
+exit 6
+exit 411
+trigger 815
+give Tickets,Heavy Bouncer
+settle 100
+use Credstick,Video Phone
+settle 200
+pick Sassie
+settle 200
+ask Talk,Calls
+bye
+settle 60
+use Credstick,Video Phone
+settle 100
+pick Glutman
+settle 200
+ask Glutman,The Cage
+bye
+talk 522,Talk,Ghouls
+bye
+talk 893,Glutman,Shadowrunners
+bye
+settle 300
+exit 11
+exit 412
+exit 16
+exit 21
+exit 55
+trigger 923
+sleep 1,Skills/Firearm/1,Attribute/Body/1
+exit 57
+exit 23
+exit 13
+exit 4
+exit 411
+avoid 622,815
+exit 7
+avoid default
+hunt Ghoul,12
+look 814
+use Scalpel,814
+settle 60
+exit 9
+use Slap Patch,Indian
+settle 100
+talk Indian
+settle 60
+ask Talk,Magic Fetish,Ghouls,Dog,Shaman
+bye
+settle 60
+look 872
+look 870
+look 882
+look 881
+loot
+exit 10
+hunt Ghoul,14
+use Scalpel,815
+exit 140
+hunt Ghoul,14
+coffins
+exit 143
+use Scalpel,812
+exit 141
+hunt Ghoul,14
+coffins
+exit 144
+use Scalpel,813
+exit 142
+hunt Ghoul,14
+coffins
+exit 145
+fight!
+hunt Ghoul,10
+get 631
+exit 140
+exit 143
+hunt Ghoul,11
+exit 12
+exit 412
+exit 16
+exit 21
+exit 55
+trigger 923
+sleep 1,Skills/Firearm/1,Attribute/Body/1
+exit 57
+farm 50,700,13,Attribute/Body,Skills/Firearm
+trigger 923
+sleep 1,Attribute/Body/1,Skills/Firearm/1
+exit 57
+farm 50,2000,20,Attribute/Body,Skills/Firearm
+farm 50,3000,20,Skills/Firearm,Attribute/Body
+farm 50,4000,20,Skills/Firearm,Skills/Computer/2
+farm 50,5000,20,Skills/Computer/2,Attribute/Strength
+farm 50,7000,20,Skills/Firearm/3,Attribute/Body/3
+farm 50,9000,24,Skills/Firearm/3,Attribute/Body/3
+farm 50,11000,24,Skills/Firearm/3,Attribute/Body/3
+farm 50,13000,30,Skills/Firearm/3,Attribute/Body/3
+trigger 923
+sleep 1,Skills/Computer,Attribute/Strength
+
+# Load the save
+resume 1
+exit 57
+exit 23
+exit 13
+exit 4
+exit 411
+trigger 815
+talk 137
+ask Talk
+ask Lone Star
+bye
+settle 300
+exit 70
+talk 478,Talk
+bye
+talk 112,Talk
+bye
+talk 99,Talk
+bye
+talk 108,Talk
+bye
+talk 674,Talk
+bye
+talk 82,Talk
+pick No
+bye
+talk 405,Talk
+bye
+exit 173
+talk 1002,Talk
+pick Yes
+settle 200
+fight!
+settle 300
+ask Negotiation
+pick Yes
+bye
+talk 1002,Talk
+pick Yes
+settle 200
+fight!
+settle 300
+bye
+talk 1002,Talk
+pick Yes
+settle 200
+fight!
+settle 300
+bye
+talk 1002,Talk
+pick Yes
+settle 200
+fight!
+settle 300
+bye
+talk 1002,Talk
+pick Yes
+settle 200
+fight!
+settle 300
+bye
+exit 26
+exit 120
+sleep 2,Attribute/Body/1,Attribute/Strength/1,Skills/Firearm/1,Attribute/Charisma/1
+exit 70
+exit 173
+talk 1002,Talk
+pick Yes
+settle 200
+fight!
+settle 300
+bye
+exit 26
+exit 120
+sleep 2,Attribute/Charisma/1,Skills/Negotiation/1
+exit 70
+talk 108,Talk,Decker,The Matrix
+bye
+talk 405,King
+bye
+talk 82,Talk
+pick Yes
+settle 100
+exit 24
+exit 401
+fight!
+exit 408
+fight!
+trigger 281
+settle 300
+talk 113,Talk,Datajack,Examination
+settle 100
+pick Yes
+settle 600
+talk 113,Talk,Cortex Bomb
+ask Examination,Shadowrunners,Hiring
+bye
+exit 409
+fight!
+exit 400
+fight!
+exit 25
+exit 76
+loot
+buy 580
+pick Yes
+buy 591
+pick Yes
+weapon Viper
+armor Mesh
+settle 60
+exit 77
+exit 296
+fight!
+exit 47
+exit 80
+talk 410,Hiring
+pick Yes
+settle 200
+bye
+talk 350,Hiring
+pick Yes
+settle 200
+bye
+exit 46
+fight!
+exit 148
+exit 396
+trigger 344
+settle 60
+board 344,440,400
+exit 33
+fight!
+hunt Ferocious,30
+get 430
+exit 34
+fight!
+exit 73
+fight!
+exit 185
+fight!
+exit 187
+talk 144,Talk,Cortex Bomb
+pick Yes
+settle 200
+trigger 452
+settle 300
+talk 114,Talk,Cortex Bomb
+settle 600
+bye
+settle 900
+ask Cyberware
+bye
+look 134
+look 921
+talk 114,Talk,Datajack,Matrix Systems
+bye
+exit 188
+talk 144,Talk,Matrix Systems,Head Computer
+bye
+exit 186
+exit 125
+fight!
+exit 461
+settle 200
+exit 464
+exit 74
+exit 37
+exit 169
+fight!
+exit 333
+settle 60
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1,Attribute/Body/1,Skills/Firearm/1
+exit 334
+exit 336
+exit 38
+exit 41
+fight!
+exit 195
+fight!
+get 597
+exit 197
+fight!
+hunt ,25
+use Iron Key,755
+settle 60
+exit 183
+fight!
+fight!
+fight!
+fight!
+fight!
+loot
+fight!
+fight!
+loot
+exit 219
+exit 196
+exit 150
+exit 36
+exit 169
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1,Skills/Firearm/1,Attribute/Body/1
+exit 334
+exit 336
+exit 38
+exit 41
+exit 195
+exit 197
+fight!
+exit 183
+fight!
+get 824
+exit 182
+bail 25
+fight!
+exit 184
+exit 219
+exit 196
+exit 150
+exit 36
+exit 169
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1,Attribute/Body/1,Skills/Firearm/1
+exit 334
+exit 336
+exit 38
+exit 41
+exit 195
+exit 197
+bail 40
+fight!
+exit 183
+fight!
+exit 182
+bail 28
+fight!
+exit 184
+bail 0
+exit 182
+fight!
+fight!
+settle 300
+loot
+try get 271
+read Password
+settle 600
+exit 184
+exit 219
+exit 196
+exit 150
+exit 36
+exit 169
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1,Attribute/Body/1,Skills/Firearm/1
+exit 334
+exit 336
+talk 816,Talk
+settle 20
+pick Yes
+settle 60
+trigger 439
+settle 60
+talk 896,Talk,Kitsune
+bye
+talk 368,Hiring
+pick Yes
+settle 200
+bye
+avoid 622,439
+exit 198
+exit 38
+fight!
+exit 72
+fight!
+exit 235
+fight!
+exit 113
+fight!
+fight!
+exit 147
+fight!
+exit 242
+settle 200
+exit 178
+fight!
+loot
+exit 163
+fight!
+loot
+exit 234
+fight!
+loot
+exit 164
+fight!
+loot
+exit 39
+exit 169
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1
+exit 334
+exit 336
+talk 816,Talk
+pick Yes
+settle 60
+trigger 439
+goto 331,400,8
+stay on
+do 413,Talk
+wait 900
+stay off
+talk 413,Talk,Dog,Kitsune
+try ask Magic Fetish
+settle 100
+bye
+exit 198
+exit 38
+fight!
+exit 72
+fight!
+exit 235
+fight!
+loot
+exit 113
+fight!
+loot
+exit 147
+fight!
+loot
+exit 242
+goto 355,470,6
+settle 1500
+ask Talk
+bye
+settle 600
+cast Heal,me
+cast Heal,me
+exit 178
+exit 163
+fight!
+loot
+exit 234
+exit 164
+fight!
+exit 39
+exit 169
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1,Attribute/Magic/2
+sleep 1,Magic/Heal/2
+exit 334
+exit 336
+exit 38
+fight!
+exit 40
+fight!
+loot
+exit 165
+fight!
+hunt Ghoul,40
+exit 291
+fight!
+exit 297
+fight!
+healat 45,7
+fight!
+fight!
+fight!
+exit 294
+fight!
+exit 475
+exit 167
+exit 43
+fight!
+fight!
+loot
+exit 42
+board 345,455,440
+exit 398
+exit 45
+trigger 582
+exit 120
+sleep 2,Attribute/Magic/1,Skills/Firearm/1
+exit 70
+healat 48,7
+exit 173
+talk 1002,Talk
+pick Yes
+fight
+fight!
+settle 300
+bye
+exit 26
+exit 120
+sleep 2,Skills/Firearm/3,Attribute/Body/2
+exit 70
+exit 173
+talk 1002,Talk
+pick Yes
+fight
+fight!
+settle 300
+bye
+exit 26
+exit 120
+sleep 2,Skills/Firearm/3,Attribute/Body/2
+exit 70
+exit 24
+fight!
+exit 148
+board 337,350,500
+exit 27
+exit 14
+exit 4
+exit 54
+exit 66
+get Paperweight
+exit 53
+exit 63
+exit 16
+exit 21
+exit 55
+trigger 923
+sleep 1
+exit 57
+farm 50,13700,30,Attribute/Magic,Attribute/Body
+farm 50,14050,30,Attribute/Magic/9,Skills/Firearm/9
+trigger 923
+sleep 1
+exit 57
+exit 23
+exit 13
+exit 17
+exit 138
+board 336,358,500
+exit 396
+board 344,440,400
+exit 33
+fight!
+loot
+exit 34
+exit 190
+fight!
+exit 194
+exit 37
+fight!
+exit 72
+fight!
+exit 235
+exit 113
+fight!
+loot
+exit 147
+fight!
+fight!
+loot
+exit 242
+goto 355,470,6
+settle 1500
+healat 50,7
+cast Heal,me
+exit 178
+exit 163
+fight!
+loot
+exit 234
+exit 164
+exit 39
+exit 40
+exit 43
+fight!
+loot
+exit 42
+board 345,455,440
+exit 398
+exit 45
+trigger 582
+exit 120
+sleep 2,Skills/Firearm/1
+exit 70
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+healat 50,7
+cast Heal,me
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 126
+fight! Dude|Mage
+fight!
+loot
+exit 119
+exit 120
+sleep 2,Attribute/Body/1,Attribute/Strength/1,Magic/Heal/1
+exit 70
+exit 24
+exit 401
+fight!
+exit 25
+exit 76
+buy 589
+pick Yes
+weapon T-250
+exit 77
+exit 296
+exit 47
+trigger 582
+exit 120
+sleep 2
+exit 70
+exit 173
+healat 48,8
+talk 1002,Talk
+pick Yes
+fight! 387
+fight! 387
+fight! 387
+fight! 387
+settle 300
+fight!
+fight!
+settle 300
+bye
+exit 26
+exit 120
+sleep 2
+exit 70
+exit 173
+healat 50,8
+exit 26
+exit 24
+exit 401
+exit 25
+exit 79
+talk Indian Shaman,Talk,Dog,Rat
+ask Talismans
+bye
+do 84,Examine
+do 85,Examine
+do 86,Examine
+buy 85
+pick Yes
+exit 78
+exit 292
+exit 47
+exit 148
+exit 396
+board 344,440,400
+exit 33
+fight!
+healat 50,8
+exit 34
+fight!
+exit 165
+fight!
+exit 291
+fight!
+exit 297
+fight!
+exit 300
+fight! 231
+fight! 231
+fight! 231
+fight! 231
+fight! 231
+settle 300
+loot
+exit 298
+exit 294
+fight!
+exit 475
+fight!
+exit 167
+exit 37
+exit 72
+exit 235
+fight!
+exit 113
+fight!
+loot
+exit 147
+fight!
+exit 242
+settle 300
+goto 355,470,6
+settle 1500
+bye
+settle 2500
+cast Heal,me
+exit 178
+exit 163
+fight!
+loot
+exit 234
+exit 164
+fight!
+exit 39
+exit 169
+talk 816,Talk
+pick Yes
+settle 60
+trigger 439
+goto 331,400,8
+stay on
+wait 900
+stay off
+stay on
+do 413,Talk
+wait 900
+stay off
+talk 413,Talk,Jester Spirit,Dark Blade,Vampires
+bye
+talk 896,Talk,Jester Spirit,Dark Blade,Vampires
+bye
+talk 897,Talk,Jester Spirit,Dark Blade,Vampires
+bye
+talk 897,Talk,Strobes
+settle 60
+pick Yes
+settle 100
+bye
+look Video Phone
+use Credstick,Video Phone
+settle 100
+pick Talis
+settle 200
+ask Talk,Jester Spirit,Dark Blade,Vampires
+bye
+settle 60
+use Credstick,Video Phone
+settle 100
+pick DBlade
+settle 200
+ask Talk,Dark Blade,Magic Fetish
+settle 200
+bye
+settle 100
+use Credstick,Video Phone
+settle 100
+pick Sassie
+settle 200
+exit 198
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1,Skills/Firearm/1,Attribute/Magic/1
+exit 334
+exit 336
+exit 38
+fight!
+exit 40
+fight!
+exit 190
+fight!
+exit 319
+exit 380
+exit 343
+exit 302
+fight!
+talk 393,Talk,Magic Fetish
+bye
+healat 50,8
+exit 306
+settle 300
+near 47
+settle 100
+ask Talk,Jester Spirit,Vampires
+give Magic Fetish,Vladimir
+settle 200
+bye
+settle 200
+fight!
+loot
+exit 303
+fight!
+exit 307
+fight!
+loot
+fight!
+loot
+get 306
+get 912
+exit 305
+exit 308
+fight!
+exit 310
+fight!
+loot
+use Bronze Key,914
+settle 60
+cast Heal,me
+exit 312
+fight!
+loot
+exit 314
+fight!
+loot
+fight!
+loot
+exit 317
+fight! Ghoul
+use Strobe
+settle 200
+near 56
+use Stake,56
+settle 400
+ask Jester Spirit
+bye
+settle 100
+use Stake,56
+settle 400
+ask Jester Spirit
+bye
+settle 100
+use Stake,56
+settle 900
+cast Heal,me
+exit 318
+exit 313
+goto 385,215,8
+fight!
+exit 311
+exit 309
+exit 304
+exit 320
+exit 380
+do 596,Examine
+do 595,Examine
+do 587,Examine
+do 583,Examine
+exit 343
+exit 192
+exit 194
+exit 37
+exit 169
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1,Skills/Firearm/1,Attribute/Body/1
+exit 334
+exit 336
+healat 50,8
+exit 38
+exit 72
+exit 235
+fight!
+exit 113
+fight!
+exit 133
+fight!
+talk 923,Talk,Bremerton,Mermaids,Docks
+bye
+get 718
+loot
+exit 132
+fight!
+exit 234
+fight!
+exit 164
+fight!
+exit 39
+exit 41
+fight!
+exit 195
+fight!
+trigger 384
+settle 100
+fight! 697
+loot
+goto 470,221,3
+hold Down+Right,70
+goto 420,221,2
+hold Down+Right,60
+near 1026
+settle 100
+talk 1026,Talk
+ask Docks
+settle 60
+bye
+talk 892,Talk
+bye
+near 1026
+settle 200
+goto 478,246,3
+settle 100
+stay on
+talk 1026,Ice
+pick Yes
+settle 200
+stay off
+ask Docks
+settle 200
+talk 797,Talk,Hiring
+bye
+settle 300
+exit 221
+exit 150
+fight!
+exit 36
+fight!
+exit 72
+exit 235
+fight!
+exit 113
+fight!
+exit 133
+talk 923,Talk,Bremerton
+pick Yes
+settle 200
+bye
+settle 300
+cast Heal,me
+trigger 369
+settle 600
+avoid 439,818
+near 679
+fight!
+loot
+exit 129
+fight!
+loot
+exit 128
+near 765
+do 765,Examine
+do 765,Open
+settle 60
+fight!
+loot
+use Crowbar,765
+settle 60
+exit 123
+fight!
+do 97,Use
+settle 60
+exit 103
+exit 137
+exit 213
+fight!
+loot
+goto 420,390,8
+fight!
+loot
+exit 328
+fight!
+loot
+exit 330
+fight!
+loot
+exit 332
+fight!
+loot
+get 226
+use Safe Key,227
+settle 60
+get 795
+settle 60
+get 920
+settle 60
+exit 331
+fight!
+exit 329
+fight!
+exit 215
+fight!
+cast Heal,me
+exit 216
+exit 134
+exit 85
+fight!
+loot
+exit 107
+fight!
+exit 106
+fight!
+goto 420,390,8
+fight!
+goto 348,360,10
+fight!
+loot
+exit 338
+fight!
+goto 420,390,8
+fight!
+loot
+exit 340
+fight!
+goto 420,390,8
+fight!
+loot
+do 91,Examine
+do 91,Use
+settle 200
+exit 339
+goto 348,360,10
+fight!
+loot
+do 95,Use
+settle 900
+do 95,Use
+settle 900
+exit 340
+fight!
+goto 348,360,10
+fight!
+do 91,Use
+settle 200
+loot
+exit 342
+use Time Bomb,228
+exit 341
+settle 300
+exit 342
+do 228,Open
+settle 60
+get 599
+exit 341
+fight!
+exit 339
+fight!
+goto 348,360,10
+fight!
+exit 337
+goto 348,360,10
+fight!
+exit 109
+cast Heal,me
+healat 50,8
+exit 84
+exit 87
+exit 111
+fight!
+exit 131
+fight!
+loot
+do 93,Use
+settle 100
+exit 114
+fight!
+loot
+exit 116
+use Green Bottle,130
+settle 200
+do 92,Examine
+do 94,Examine
+do 96,Examine
+do 94,Use
+settle 100
+do 96,Use
+settle 100
+exit 118
+settle 300
+cast Heal,me
+exit 473
+fight!
+exit 211
+fight!
+cast Heal,me
+exit 75
+settle 200
+goto 428,500,10
+fight! 421
+goto 428,570,10
+fight! 421
+stay on
+talk 421,Laughlyn
+settle 300
+stay off
+talk 421,Talk,Drake,Volcano,Dog,Jester Spirit
+bye
+settle 1200
+get 421
+settle 300
+trigger 190
+settle 400
+exit 132
+exit 234
+fight!
+exit 164
+exit 39
+exit 169
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1,Attribute/Magic/2,Skills/Firearm/1
+healat 50,8
+exit 334
+exit 336
+exit 38
+exit 72
+exit 382
+fight!
+loot
+cast Heal,me
+use Cyberdeck,841
+matrix 30
+settle 400
+trigger 924
+healat 60,8
+goto 612,470,8
+fight!
+fight!
+fight!
+loot
+cast Heal,me
+use Cyberdeck,850
+matrix 30
+settle 400
+cast Heal,me
+use Cyberdeck,849
+matrix 30
+settle 400
+settle 600
+trigger 924
+settle 200
+exit 121
+fight!
+exit 166
+fight!
+exit 191
+exit 319
+exit 380
+buy 587
+pick Yes
+settle 60
+armor Partial
+exit 343
+exit 192
+exit 194
+exit 37
+exit 169
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1
+exit 334
+exit 336
+exit 38
+exit 72
+exit 382
+fight!
+trigger 924
+settle 60
+healat 50,8
+trigger 542
+fight!
+fight!
+loot
+use Cyberdeck,836
+matrix 30
+settle 400
+cast Heal,me
+use Cyberdeck,857
+matrix 30
+settle 400
+cast Heal,me
+use Cyberdeck,851
+matrix 30
+settle 400
+cast Heal,me
+avoid 439,818,542
+settle 300
+trigger 924
+fight!
+fight!
+loot
+use Cyberdeck,834
+matrix 30
+settle 400
+cast Heal,me
+use Cyberdeck,827
+matrix 30
+settle 400
+cast Heal,me
+settle 300
+trigger 924
+fight!
+fight!
+loot
+cast Heal,me
+use Cyberdeck,861
+matrix 30
+settle 400
+use Cyberdeck,862
+matrix 30
+settle 400
+trigger 924
+fight!
+fight!
+fight!
+loot
+look Video Phone
+use Cyberdeck,867
+matrix 30
+settle 400
+trigger 924
+fight!
+loot
+talk Helicopter Pilot
+bye
+avoid 439,818
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 200
+exit 121
+exit 166
+fight!
+exit 191
+exit 319
+exit 192
+exit 194
+exit 37
+exit 169
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1,Attribute/Magic/2
+exit 334
+exit 336
+exit 38
+exit 72
+exit 382
+avoid 439,818,542
+settle 300
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 150
+talk Helicopter Pilot,Volcano
+settle 600
+bye
+settle 100
+avoid 266,267,274,275,282,283,290,291,439,818,542
+exit 245
+trigger 266
+settle 20
+fight!
+loot
+exit 95
+fight!
+loot
+exit 251
+talk Scientist
+bye
+use Cyberdeck,848
+matrix 30
+settle 400
+exit 96
+trigger 274
+settle 20
+fight!
+loot
+exit 231
+settle 30
+fight!
+use Cyberdeck,842
+matrix 30
+settle 400
+exit 222
+exit 225
+fight!
+loot
+exit 227
+fight!
+loot
+cast Heal,me
+exit 349
+settle 30
+fight!
+use Cyberdeck,845
+matrix 30
+settle 400
+exit 350
+exit 229
+settle 30
+fight!
+trigger 282
+settle 20
+fight!
+loot
+healat 50,8
+exit 257
+settle 30
+fight!
+exit 273
+settle 30
+fight!
+exit 275
+settle 30
+fight!
+use Cyberdeck,865
+matrix 30
+settle 400
+cast Heal,me
+exit 260
+exit 261
+settle 30
+fight!
+exit 267
+settle 30
+fight!
+loot
+exit 277
+settle 30
+fight!
+cast Heal,me
+use Cyberdeck,868
+matrix 30
+settle 400
+use Cyberdeck,863
+matrix 30
+settle 400
+cast Heal,me
+use Cyberdeck,853
+matrix 30
+settle 400
+exit 280
+settle 30
+fight!
+loot
+use Cyberdeck,843
+matrix 30
+settle 400
+cast Heal,me
+exit 268
+settle 30
+fight!
+loot
+trigger 290
+settle 20
+fight!
+loot
+hunt
+loot
+cast Heal,me
+exit 154
+settle 30
+fight!
+loot
+exit 157
+settle 30
+fight!
+loot
+exit 159
+settle 30
+fight!
+loot
+fight!
+fight!
+settle 200
+get Serpent Scales
+exit 161
+settle 30
+exit 158
+exit 156
+exit 153
+exit 155
+trigger 291
+wait 400
+settle 30
+cast Heal,me
+healat 45,8
+avoid 266,267,274,275,282,283,290,291,439,818,542
+exit 282
+exit 264
+exit 262
+exit 258
+exit 256
+trigger 283
+wait 400
+settle 30
+avoid 266,267,274,275,282,283,290,291,439,818,542
+exit 228
+exit 226
+exit 224
+trigger 275
+wait 400
+settle 30
+avoid 266,267,274,275,282,283,290,291,439,818,542
+exit 101
+trigger 267
+wait 400
+settle 30
+exit 244
+settle 30
+talk Helicopter Pilot,Drake
+pick Yes
+bye
+settle 300
+avoid 439,818
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 200
+exit 121
+exit 166
+fight!
+exit 191
+exit 319
+exit 380
+buy 594
+pick Yes
+settle 60
+weapon HK
+exit 343
+exit 192
+exit 194
+exit 37
+exit 169
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1,Attribute/Body/1,Attribute/Magic/1
+exit 334
+exit 336
+exit 38
+exit 72
+exit 382
+avoid 439,818,542
+settle 300
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 150
+talk Helicopter Pilot,Volcano
+bye
+settle 300
+avoid 266,267,274,275,282,283,290,291,439,818,542
+healat 50,8
+exit 245
+trigger 266
+exit 95
+trigger 274
+exit 225
+exit 227
+exit 229
+trigger 282
+exit 257
+exit 261
+exit 267
+exit 281
+exit 268
+trigger 290
+cast Heal,me
+fight!
+hunt
+loot
+exit 285
+settle 10
+hunt
+loot
+cast Heal,me
+exit 287
+settle 20
+fight!
+avoid 266,267,274,275,282,283,290,291,439,818,542
+healat 50,8
+exit 286
+settle 10
+hunt
+cast Heal,me
+exit 284
+fight!
+trigger 291
+wait 400
+settle 30
+avoid 266,267,274,275,282,283,290,291,439,818,542
+fight!
+exit 282
+settle 10
+fight!
+exit 264
+settle 10
+fight!
+loot
+exit 262
+fight!
+exit 258
+fight!
+exit 256
+settle 10
+fight!
+loot
+trigger 283
+wait 400
+settle 30
+avoid 266,267,274,275,282,283,290,291,439,818,542
+fight!
+exit 228
+settle 10
+fight!
+loot
+exit 226
+exit 224
+trigger 275
+wait 400
+settle 30
+avoid 266,267,274,275,282,283,290,291,439,818,542
+fight!
+loot
+exit 101
+settle 10
+fight!
+loot
+trigger 267
+wait 400
+settle 30
+exit 244
+settle 30
+talk Helicopter Pilot,Drake
+pick Yes
+bye
+settle 300
+avoid 439,818
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 200
+exit 121
+exit 39
+exit 169
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1,Magic/Powerball/5
+exit 334
+exit 336
+exit 38
+exit 72
+exit 382
+avoid 439,818,542
+settle 300
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 150
+talk Helicopter Pilot,Volcano
+bye
+settle 300
+avoid 266,267,274,275,282,283,290,291,439,818,542
+spell Heal
+healat 50,8
+exit 245
+trigger 266
+exit 95
+trigger 274
+exit 225
+exit 227
+exit 229
+trigger 282
+exit 257
+exit 261
+exit 267
+exit 281
+exit 268
+trigger 290
+fight!
+hunt
+exit 285
+settle 10
+hunt
+loot
+exit 287
+settle 20
+fight!
+avoid 266,267,274,275,282,283,290,291,439,818,542
+spell Heal
+cast Heal,me
+healat 50,8
+exit 286
+settle 10
+hunt
+cast Heal,me
+exit 284
+fight!
+trigger 291
+wait 400
+settle 30
+avoid 266,267,274,275,282,283,290,291,439,818,542
+fight!
+exit 282
+settle 10
+exit 264
+settle 10
+fight!
+exit 262
+exit 258
+exit 256
+settle 10
+fight!
+trigger 283
+wait 400
+settle 30
+avoid 266,267,274,275,282,283,290,291,439,818,542
+fight!
+exit 228
+settle 10
+fight!
+exit 226
+exit 224
+trigger 275
+wait 400
+settle 30
+avoid 266,267,274,275,282,283,290,291,439,818,542
+fight!
+exit 101
+settle 10
+fight!
+trigger 267
+wait 400
+settle 30
+exit 244
+settle 30
+talk Helicopter Pilot,Drake
+pick Yes
+bye
+settle 300
+avoid 439,818
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 200
+exit 121
+exit 39
+exit 40
+exit 73
+exit 185
+exit 187
+talk 144,Talk,Cyberware
+bye
+settle 300
+trigger 452
+settle 200
+buy 796
+settle 100
+pick Yes
+settle 600
+exit 188
+exit 186
+exit 125
+exit 74
+exit 37
+exit 169
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1,Magic/Powerball/1,Magic/Heal/1
+exit 334
+exit 336
+exit 38
+exit 72
+exit 382
+avoid 439,818,542
+settle 300
+settle 200
+goto 490,452,5
+settle 300
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 350
+trigger 924
+settle 150
+talk Helicopter Pilot,Volcano
+bye
+settle 300
+avoid 266,267,274,275,282,283,290,291,439,818,542
+healat 50,9
+exit 245
+trigger 266
+exit 95
+trigger 274
+exit 225
+exit 227
+exit 229
+trigger 282
+exit 257
+exit 261
+exit 267
+exit 281
+exit 268
+trigger 290
+fight!
+hunt
+exit 285
+settle 30
+hunt
+loot
+exit 287
+settle 20
+fight!
+cast Heal,me
+cast Heal,me
+exit 289
+
+# Drake
+use Jester Spirit
+settle 1000
+drake 515,442,60,388
+settle 300
+exit 162
+settle 60
+talk Scientist,Talk,Drake,Head Computer
+bye
+settle 300
+avoid 439,818
+goto 556,446,4
+settle 300
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 250
+trigger 542
+settle 200
+exit 121
+exit 39
+exit 169
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1,Attribute/Body/2
+exit 334
+exit 336
+exit 38
+exit 40
+exit 73
+fight!
+loot
+exit 461
+settle 100
+avoid 439,818,542,547,930
+healat 60,9
+use Cyberdeck,835
+matrix 30
+settle 60
+goto 672,535,8
+settle 200
+goto 672,535,4
+settle 500
+trigger 930
+fight!
+loot
+spell Heal
+exit 361
+fight!
+fight!
+hunt
+loot
+use Cyberdeck,840
+matrix 30
+settle 400
+cast Heal,me
+exit 359
+fight!
+exit 360
+fight!
+fight!
+hunt
+loot
+use Cyberdeck,866
+matrix 30
+settle 400
+cast Heal,me
+exit 358
+goto 575,518,4
+settle 700
+trigger 930
+fight!
+fight!
+loot
+exit 367
+fight!
+fight!
+hunt
+loot
+use Cyberdeck,828
+matrix 30
+settle 400
+exit 366
+fight!
+exit 362
+fight!
+fight!
+hunt
+loot
+use Cyberdeck,830
+matrix 30
+settle 400
+exit 365
+fight!
+loot
+goto 575,518,4
+settle 700
+trigger 930
+avoid 439,818,542,930
+goto 480,518,4
+settle 900
+trigger 547
+fight!
+fight!
+loot
+goto 480,518,4
+settle 900
+trigger 547
+fight!
+goto 480,518,4
+settle 900
+trigger 547
+exit 464
+fight!
+exit 74
+exit 190
+fight!
+exit 319
+exit 380
+look 588
+bye
+buy 588
+settle 60
+pick Yes
+settle 60
+weapon AS-7
+exit 343
+exit 192
+exit 194
+exit 37
+exit 169
+exit 333
+talk Hotel Manager,Talk
+pick Yes
+bye
+trigger 363
+sleep 1,Attribute/Body/1,Magic/Heal/1
+avoid 439,818,542,547,930
+healat 60,10
+exit 334
+exit 336
+exit 38
+exit 40
+exit 73
+fight!
+exit 461
+goto 672,535,4
+settle 900
+trigger 930
+goto 575,518,4
+settle 900
+trigger 930
+goto 575,518,4
+settle 900
+trigger 930
+fight!
+exit 373
+fight!
+fight!
+hunt
+loot
+use Cyberdeck,837
+matrix 30
+settle 400
+exit 372
+fight!
+exit 368
+fight!
+fight!
+hunt
+loot
+use Cyberdeck,831
+matrix 30
+settle 400
+exit 369
+goto 575,518,4
+settle 900
+trigger 930
+fight!
+exit 379
+fight!
+fight!
+hunt
+loot
+use Cyberdeck,829
+matrix 30
+settle 400
+cast Heal,me
+exit 378
+exit 374
+fight!
+fight!
+hunt
+loot
+cast Heal,me
+use Cyberdeck,1005
+
+# The AI computer, the escape, and the ending
+matrix 30
+wait 21000

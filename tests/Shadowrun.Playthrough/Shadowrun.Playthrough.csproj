@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Shadowrun.Assets\Shadowrun.Assets.csproj" />
+    <ProjectReference Include="..\..\src\Shadowrun.Core\Shadowrun.Core.csproj" />
+    <ProjectReference Include="..\..\src\Shadowrun.Host\Shadowrun.Host.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="story.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

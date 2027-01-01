@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Shadowrun.Core/Shadowrun.Core.csproj" />
+    <Project Path="src/Shadowrun.Assets/Shadowrun.Assets.csproj" />
+    <Project Path="src/Shadowrun.Host/Shadowrun.Host.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Shadowrun.Playthrough/Shadowrun.Playthrough.csproj" />
+    <Project Path="tests/Shadowrun.Tests/Shadowrun.Tests.csproj" />
+  </Folder>
+</Solution>
